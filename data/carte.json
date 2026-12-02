@@ -1,6 +1,6 @@
 {
   "_aide": "Modifiez ce fichier pour changer la carte. 'prix' est un nombre (12 ou 9.5) ou une liste de formats {\"25 cl\": 5, \"50 cl\": 9.5}. Mettez prix à null pour afficher « prix à venir ». 'vedette': true affiche le plat sur la page d'accueil (avec 'photo'). Une section avec \"aCompleter\": true affiche un encart jaune.",
-  "miseAJour": "Carte relevée sur l'ardoise du restaurant (photo du 14 novembre 2026)",
+  "miseAJour": "Carte d'hiver 2026-2027, relevée sur la carte imprimée (photo du 2 décembre 2026). Menu enfant et desserts inchangés.",
   "cartes": [
     {
       "id": "carte",
@@ -17,85 +17,38 @@
           "plats": [
             {
               "nom": {
-                "fr": "Poireaux vinaigrette à l'ancienne",
-                "en": "Leeks vinaigrette, old-style"
+                "fr": "Soupe à l'oignon gratinée, croûtons dorés",
+                "en": "French onion soup au gratin, golden croutons"
               },
-              "prix": 11
+              "prix": 13
             },
             {
               "nom": {
-                "fr": "Œuf poché en meurette, lardons et champignons",
-                "en": "Poached egg in red wine sauce, bacon and mushrooms"
-              },
-              "prix": 14,
-              "vedette": true,
-              "photo": "o054"
-            },
-            {
-              "nom": {
-                "fr": "Panisses dorées, rouille",
-                "en": "Golden panisses (chickpea fries), house rouille"
-              },
-              "prix": 12
-            },
-            {
-              "nom": {
-                "fr": "Sardines marinées, citron & huile d'olive",
-                "en": "Marinated sardines, lemon & olive oil"
-              },
-              "prix": 11
-            },
-            {
-              "nom": {
-                "fr": "Os à moelle rôti, fleur de sel",
-                "en": "Roast bone marrow, fleur de sel"
-              },
-              "prix": 14
-            },
-            {
-              "nom": {
-                "fr": "Foie gras de canard, chutney de saison",
-                "en": "Duck foie gras, seasonal chutney"
+                "fr": "Gravlax de saumon, crème citronnée, aneth & pain toasté",
+                "en": "Salmon gravlax, lemon cream, dill & toasted bread"
               },
               "prix": 17
             },
             {
               "nom": {
-                "fr": "La Tartine Rouge & Roche",
-                "en": "The Rouge & Roche tartine"
-              },
-              "prix": 24
-            }
-          ]
-        },
-        {
-          "titre": {
-            "fr": "Les grandes salades",
-            "en": "Large salads"
-          },
-          "plats": [
-            {
-              "nom": {
-                "fr": "La César poulet croustillant & parmesan",
-                "en": "Caesar, crispy chicken & parmesan"
+                "fr": "Foie gras de canard, chutney de saison, brioche toastée",
+                "en": "Duck foie gras, seasonal chutney, toasted brioche"
               },
               "prix": 21
             },
             {
               "nom": {
-                "fr": "L'Automnale, butternut rôti, jambon cru, grenade & graines de courge",
-                "en": "Autumn salad, roast butternut, cured ham, pomegranate & pumpkin seeds"
+                "fr": "Panisses dorées, rouille",
+                "en": "Golden panisses (chickpea fries), rouille"
               },
-              "prix": 23,
-              "vedette": true,
-              "photo": "o098"
+              "prix": 12
             },
             {
               "nom": {
-                "fr": "La Chèvre Chaud, lardons, noix & miel",
-                "en": "Warm goat's cheese, bacon, walnuts & honey"
+                "fr": "Planche corse, charcuterie & fromages corses",
+                "en": "Corsican board, Corsican charcuterie & cheeses"
               },
-              "prix": 24
+              "prix": 25
             }
           ]
         },
@@ -107,58 +60,90 @@
           "plats": [
             {
               "nom": {
-                "fr": "Poulpe grillé, pomme de terre grenaille & sauce aux poivrons",
-                "en": "Grilled octopus, baby potatoes & pepper sauce"
+                "fr": "Daube de joue de bœuf, polenta crémeuse & jus de cuisson",
+                "en": "Braised beef cheek daube, creamy polenta & cooking juices"
               },
               "prix": 29
             },
             {
               "nom": {
-                "fr": "Sole meunière, beurre noisette et pommes vapeur",
-                "en": "Sole meunière, brown butter and steamed potatoes"
+                "fr": "Le Poulpe Signature",
+                "en": "Our signature octopus"
               },
-              "prix": 33,
-              "vedette": true,
-              "photo": "o094"
+              "prix": 29
             },
             {
               "nom": {
-                "fr": "Dos de cabillaud en croûte d'herbes, mousseline de patate douce",
-                "en": "Herb-crusted cod loin, sweet potato mousseline"
+                "fr": "Le Burger Rouge & Roche, comté affiné, oignons confits & frites",
+                "en": "The Rouge & Roche burger, aged comté, confit onions & fries"
               },
-              "prix": 27
+              "prix": 26
             },
             {
               "nom": {
-                "fr": "Soupe de poissons de roche, rouille et croûtons",
-                "en": "Rock fish soup, rouille and croutons"
+                "fr": "Soupe de poissons de roche, rouille, croûtons & fromage râpé",
+                "en": "Rock fish soup, rouille, croutons & grated cheese"
               },
-              "prix": 28,
+              "prix": 36,
               "vedette": true,
               "photo": "o082"
             },
             {
               "nom": {
-                "fr": "Paleron de bœuf confit, polenta dorée et jus corsé",
-                "en": "Slow-cooked beef chuck, golden polenta and rich jus"
+                "fr": "Suprême de chapon rôti, purée de céleri & sauce aux cèpes",
+                "en": "Roast capon breast, celeriac purée & cep sauce"
               },
-              "prix": 25,
-              "vedette": true,
-              "photo": "o089"
+              "prix": 32
             },
             {
               "nom": {
-                "fr": "Entrecôte de bœuf grillée, frites et sauce Rouge et Roche",
-                "en": "Grilled rib-eye steak, house fries and Rouge et Roche sauce"
+                "fr": "Filet de Saint-Pierre, beurre blanc & fondue de poireaux",
+                "en": "John Dory fillet, beurre blanc & melted leeks"
               },
-              "prix": 35
+              "prix": 34
             },
             {
               "nom": {
-                "fr": "Coquillettes crémeuses à la truffe, copeaux de parmesan",
-                "en": "Creamy truffle coquillettes pasta, parmesan shavings"
+                "fr": "Gratin de gnocchis, gorgonzola, noix & parmesan gratiné",
+                "en": "Gnocchi gratin, gorgonzola, walnuts & melted parmesan"
               },
               "prix": 25
+            },
+            {
+              "nom": {
+                "fr": "La César, poulet rôti ou croustillant, parmesan & sauce César",
+                "en": "Caesar salad, roast or crispy chicken, parmesan & Caesar dressing"
+              },
+              "prix": 22
+            },
+            {
+              "nom": {
+                "fr": "La Chèvre Chaud, chèvre fondant, poire rôtie, noix & miel",
+                "en": "Warm goat's cheese, roast pear, walnuts & honey"
+              },
+              "prix": 24
+            }
+          ]
+        },
+        {
+          "titre": {
+            "fr": "Les pinsah",
+            "en": "Pinsa"
+          },
+          "plats": [
+            {
+              "nom": {
+                "fr": "Pinsah montagnarde, reblochon, lardons & oignons confits",
+                "en": "Mountain pinsa, reblochon, bacon & confit onions"
+              },
+              "prix": 18
+            },
+            {
+              "nom": {
+                "fr": "Pinsah à la truffe, crème de truffe, champignons & parmesan",
+                "en": "Truffle pinsa, truffle cream, mushrooms & parmesan"
+              },
+              "prix": 23
             }
           ]
         },
