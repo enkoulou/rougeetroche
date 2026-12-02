@@ -27,14 +27,14 @@
                 "fr": "Gravlax de saumon, crème citronnée, aneth & pain toasté",
                 "en": "Salmon gravlax, lemon cream, dill & toasted bread"
               },
-              "prix": 17
+              "prix": 18
             },
             {
               "nom": {
                 "fr": "Foie gras de canard, chutney de saison, brioche toastée",
                 "en": "Duck foie gras, seasonal chutney, toasted brioche"
               },
-              "prix": 21
+              "prix": 17
             },
             {
               "nom": {
@@ -114,7 +114,7 @@
                 "fr": "La César, poulet rôti ou croustillant, parmesan & sauce César",
                 "en": "Caesar salad, roast or crispy chicken, parmesan & Caesar dressing"
               },
-              "prix": 22
+              "prix": 21
             },
             {
               "nom": {
