@@ -63,7 +63,9 @@
                 "fr": "Daube de joue de bœuf, polenta crémeuse & jus de cuisson",
                 "en": "Braised beef cheek daube, creamy polenta & cooking juices"
               },
-              "prix": 29
+              "prix": 29,
+              "vedette": true,
+              "photo": "o089"
             },
             {
               "nom": {
@@ -78,15 +80,6 @@
                 "en": "The Rouge & Roche burger, aged comté, confit onions & fries"
               },
               "prix": 26
-            },
-            {
-              "nom": {
-                "fr": "Soupe de poissons de roche, rouille, croûtons & fromage râpé",
-                "en": "Rock fish soup, rouille, croutons & grated cheese"
-              },
-              "prix": 36,
-              "vedette": true,
-              "photo": "o082"
             },
             {
               "nom": {

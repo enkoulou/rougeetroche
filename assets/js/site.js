@@ -123,7 +123,7 @@
     }
     else if (pdjHabituel) $$('[data-pdj-txt]').forEach(e => e.textContent = en ? 'A dish of the day every lunchtime, ' + RR.euro(pdjHabituel) + '. Ask your waiter.' : 'Plat du jour chaque midi, ' + RR.euro(pdjHabituel) + '. Demandez-le en salle.');
     /* ── plat mis en avant sur l'accueil (prix lu dans la carte) ── */
-    const vd = vedettes.find(v => v.photo === 'o082');
+    const vd = vedettes.find(v => v.photo === 'o089');
     if (vd) { $$('[data-plat]').forEach(e => e.textContent = vd.nom.split(',')[0]); $$('[data-plat-prix]').forEach(e => e.textContent = RR.euro(vd.prix)); $$('[data-plat-rub]').forEach(e => e.textContent = vd.rubrique); }
 
     /* ── page Carte ── */
